@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Login Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<!--Navbar-->
+<nav class="navbar">
+    <div class="logo">codeWithKeedo</div>
+    <ul id="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+        <span></span>   
+        <span></span>        
+        <span></span>
+    </div>
+</nav>
+
+<!--Login Card-->
+<div class="login-card">
+    <h2>Login</h2>
+    <form autocomplete="off" id="form">
+    <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="Enter your email">
+        <div class="error" id="emailError"></div>
+    </div>
+    <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="Enter your password" autocomplete="new-password">
+        <span class="toggle-password" id="togglePassword">Show</span>
+        <div class="error" id="passwordError"></div>
+    </div>
+    <button type="submit" class="btn">Login</button>
+    </form>
+</div>
+    <script src="script.js" defer></script>
+</body>
+</html>
